@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MediaTek: VID 0x0E8D (3725) -->
+    <usb-device vendor-id="3725" product-id="3" />     <!-- 0x0E8D / 0x0003  BROM -->
+    <usb-device vendor-id="3725" product-id="8192" />  <!-- 0x0E8D / 0x2000  Preloader -->
+    <usb-device vendor-id="3725" />                    <!-- any other MTK mode -->
+
+    <!-- UNISOC / Spreadtrum (SPRD): VID 0x1782 (6018) -->
+    <usb-device vendor-id="6018" product-id="19712" /> <!-- 0x1782 / 0x4D00  diag/download -->
+    <usb-device vendor-id="6018" />                    <!-- any other SPRD mode -->
+
+    <!-- Fastboot fallback (some devices expose unlock over fastboot): 0x18D1 (6353), 0x0E8D -->
+    <usb-device vendor-id="6353" />                    <!-- Google/AOSP fastboot -->
+</resources>

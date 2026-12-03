@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Red State Rescue</string>
+
+    <!-- Connection -->
+    <string name="status_waiting">Cihaz bekleniyor… Telefonu kapalıyken OTG ile tak (BROM için ses tuşlarına basılı tut).</string>
+    <string name="status_detected">Cihaz algılandı</string>
+    <string name="status_no_permission">USB izni gerekiyor</string>
+    <string name="btn_connect">Bağlan</string>
+    <string name="btn_grant">İzin ver</string>
+
+    <!-- Actions -->
+    <string name="btn_diagnose">Sorunu Teşhis Et</string>
+    <string name="btn_backup">Bölümleri Yedekle</string>
+    <string name="btn_repair">Onar ve Yeniden Başlat</string>
+    <string name="btn_unlock">Bootloader Aç (VERİLER SİLİNİR)</string>
+    <string name="btn_reboot">Yeniden Başlat</string>
+
+    <!-- Labels -->
+    <string name="hint_otg">İpucu: Kurtarılacak MediaTek/UNISOC cihazı KAPAT, ses tuşlarına basılı tutup OTG kablosuyla bu telefona tak.</string>
+</resources>
